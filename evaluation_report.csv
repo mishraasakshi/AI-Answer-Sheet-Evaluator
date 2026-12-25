@@ -1,0 +1,4 @@
+question_number_x,answer_x,pages_x,unreadable_x,confidence_x,question_number_y,question,answer_y,pages_y,unreadable_y,confidence_y
+Q1,Machine learning learns patterns from data.,[1],False,1.0,,,,,,
+Q2,Overfitting means memorising training data. It can be reduced using regularization.,"[1, 2]",False,1.0,,,,,,
+Q3,Precision measures correct positive prediction. Recall measures detected actual positives.,[2],False,1.0,,,,,,

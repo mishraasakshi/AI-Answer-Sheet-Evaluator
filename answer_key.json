@@ -1,0 +1,5 @@
+{
+  "Q1": "Machine learning learns patterns from data.",
+  "Q2": "Overfitting causes poor generalization. Regularization helps prevent it.",
+  "Q3": "Precision = TP/(TP+FP).Recall = TP/(TP+FN)."
+}
